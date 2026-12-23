@@ -1,45 +1,32 @@
-# Hi, I’m Mubien.
+# Hi, I'm Mubien Ahsan.
 
-I build useful AI tools and study what happens when these systems move from answering questions
-to making decisions and taking action.
+**Make sense of AI. Build with confidence.**
 
-My work sits across **AI product strategy, governance, risk, and hands-on building**. I care about
-making complex systems understandable, testing claims against evidence, and giving people clear
-ways to decide what should happen next.
+I build AI products, explore how technology is changing the way we work, and share what I learn along the way — including the mistakes.
 
-## Selected work
+My background in risk consulting and corporate law shapes how I approach technology: start with a real problem, build something useful, and make the results verifiable. The projects and research shared here are independent, personal work.
 
-### [AI Product Launch Review](https://mubienahsan.com/launch-review)
-A working review tool that turns an AI product description into explicit risks, evidence gaps,
-launch conditions, and a decision path. It is paired with a professional execution kit covering
-risk, evaluation, framework applicability, ownership, and decision records.
+[Website](https://mubienahsan.com) · [Frozen Truth — free newsletter](https://mubienahsan.com/frozentruth) · [LinkedIn](https://www.linkedin.com/in/mubienahsan)
 
-### [Agents That Spend](https://mubienahsan.com/research/autonomy-governance)
-Original research on authority and accountability when an AI agent can transact. The work connects
-product design to the practical questions: who authorized the action, what was checked at the
-moment of commitment, and what evidence exists afterward?
+## Selected builds
 
-### [Fable](https://fable-nu.vercel.app)
-A production AI communication coach for rehearsing difficult professional conversations. It
-combines adaptive simulation, voice, structured feedback, authentication, usage controls, and
-subscription billing.
+| Project | What it does |
+| --- | --- |
+| [AI Governance Agent](https://mubienahsan.com/projects/ai-governance-agent#demonstration) | A case study of an AI-assisted governance assessment, with evidence-linked findings, identified gaps and clarifying questions. |
+| [AI Product Launch Review](https://mubienahsan.com/launch-review) | An interactive tool for exploring AI product risks, evidence gaps and launch readiness. |
+| [Fable](https://mubienahsan.com/projects/fable) | An AI-powered learning experiment for rehearsing difficult professional conversations and reflecting on feedback. |
 
-### [Caveman](https://github.com/mubien15/Caveman)
-A mobile-first browser survival game with a generated world, touch controls, dynamic lighting,
-fauna, audio, and an automated Playwright test harness. An experiment in using AI collaboration to
-ship a surprisingly complete product quickly.
+## Research & practical resources
 
-## How I approach AI
+- [Frozen Truth](https://mubienahsan.com/frozentruth) — independent research, hands-on experiments and practical perspectives on AI and the future of work.
+- [AI Skill Canvas](https://mubienahsan.com/playbooks/ai-skill-canvas) — a reusable six-part template for turning a repeatable task into an AI skill.
+- [Agents That Spend](https://mubienahsan.com/agents) — an interactive exploration of agent authority, permissions and accountability.
+- [Free AI courses and playbooks](https://mubienahsan.com/courses) — practical resources for getting started and building with confidence.
 
-- **Build first:** working products reveal questions that abstract discussion misses.
-- **Evidence over fluency:** a confident output is still a claim that needs testing.
-- **Govern the action:** controls matter most where a system changes the world, commits money, or
-  affects a person.
-- **Explain clearly:** depth is useful only when someone can act on it.
-- **Stay curious about the limits:** alignment, recursive learning, and emergent behavior deserve
-  careful study without hype or dismissal.
+## How I approach building
 
-I document the products, frameworks, and reasoning behind the work at
-**[mubienahsan.com](https://mubienahsan.com)**.
+- **Problem first:** establish what is worth solving and how success can be measured.
+- **Structure before scale:** break complex workflows into reusable, testable steps.
+- **Evidence over confidence:** make outputs traceable and independently verifiable.
 
-[LinkedIn](https://www.linkedin.com/in/mubienahsan) · [Email](mailto:hello@mubienahsan.com)
+I document what I build, learn and question at [mubienahsan.com](https://mubienahsan.com).
