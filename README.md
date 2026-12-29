@@ -12,7 +12,7 @@ My background in risk consulting and corporate law shapes how I approach technol
 
 | Project | What it does |
 | --- | --- |
-| [Agent Team](https://mubienahsan.com/projects/agent-team) | Eleven AI agents in six small teams, coordinated by one Chief of staff, that help run my website and newsletter. Nothing goes out without my approval. |
+| [Agent Team](https://mubienahsan.com/projects/agent-team) | Eleven AI agents in six small teams, coordinated by one Chief of Staff, that help run my website and newsletter. Nothing goes out without my approval. |
 | [AI Skills](https://github.com/mubien15/ai-skills) | Four reusable skills for taking an AI idea from framing the problem to designing the skill or agent and evaluating whether it works. |
 | [AI Governance Agent](https://mubienahsan.com/projects/ai-governance-agent#demonstration) | A case study of an AI-assisted governance assessment, with evidence-linked findings, identified gaps and clarifying questions. |
 | [AI Product Launch Review](https://mubienahsan.com/launch-review) | An interactive tool for exploring AI product risks, evidence gaps and launch readiness. |
